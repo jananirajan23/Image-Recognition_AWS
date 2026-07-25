@@ -5,3 +5,7 @@ __pycache__/
 .venv/
 venv/
 .streamlit/secrets.toml
+# Elastic Beanstalk Files
+.elasticbeanstalk/*
+!.elasticbeanstalk/*.cfg.yml
+!.elasticbeanstalk/*.global.yml
